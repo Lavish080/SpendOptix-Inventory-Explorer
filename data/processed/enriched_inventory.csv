@@ -1,0 +1,31 @@
+property_name,type,cpm_inr,monthly_users,content_category,languages,platform,environment,media_type,geography,floor_cpm_inr,derived_status,estimation_method,confidence_level
+JioHotstar,OTT,155,"350,000,000","Sports, Entertainment, Kids","Hindi, English, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi","Android, iOS, Web",OTT,Video,Top 8 metros,108.5,Estimated,Property category and service type based heuristic,Medium
+DramaBox - Stream Drama Shorts,OTT,155,"7,350,000",Entertainment,"Hindi, English","Android, iOS",OTT,Video,National,108.5,Estimated,Property category and service type based heuristic,Medium
+Aaj Tak,OTT,110,"15,000,000",News,Hindi,"Android, iOS, Web",OTT,Video,National,77.0,Estimated,Property category and service type based heuristic,Medium
+ZEE5,OTT,180,"79,000,000","Entertainment, Movies, Regional, Kids","Hindi, English, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi","Android, iOS, Web",OTT,Video,Top 8 metros,126.0,Estimated,Property category and service type based heuristic,Medium
+Viki: Asian Dramas & Movies,OTT,180,"800,000",Entertainment,English,"Android, iOS, Web",OTT,Video,National,126.0,Estimated,Property category and service type based heuristic,Medium
+JioTV+,OTT,155,"18,000,000","Entertainment, News, Sports","Hindi, English, Tamil, Telugu","Android, Web",OTT,Video,National,108.5,Estimated,Property category and service type based heuristic,Medium
+Sun NXT,OTT,245,"12,500,000","Entertainment, Movies, Regional","Tamil, Telugu, Kannada, Malayalam","Android, iOS, Web",OTT,Video,National,171.5,Estimated,Property category and service type based heuristic,Medium
+Plex: Find Movies & TV Shows,OTT,265,"200,000","Entertainment, Movies",English,"Android, iOS, Web",OTT,Video,National,185.5,Estimated,Property category and service type based heuristic,Medium
+Soda Reels - Drama & show,OTT,110,"150,000",Entertainment,"Hindi, English","Android, iOS",OTT,Video,National,77.0,Estimated,Property category and service type based heuristic,Medium
+Fun Drama - Watch Short Dramas,OTT,155,"50,000",Entertainment,"Hindi, English","Android, iOS",OTT,Video,National,108.5,Estimated,Property category and service type based heuristic,Medium
+Coolita Channel,CTV,205,"2,000,000",Entertainment,English,CTV/Smart TV,CTV,Video,National,143.5,Estimated,Property category and service type based heuristic,Medium
+JioHotstar,CTV,220,"35,000,000","Sports, Entertainment, Kids","Hindi, English, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi","Android, iOS, Web",CTV,Video,Top 8 metros,154.0,Estimated,Property category and service type based heuristic,Medium
+JioTV+,CTV,165,"18,000,000","Entertainment, News, Sports","Hindi, English, Tamil, Telugu","Android, Web",CTV,Video,National,115.5,Estimated,Property category and service type based heuristic,Medium
+Browser TV Web - BrowseHere,CTV,220,"3,000,000",Utilities,English,CTV/Smart TV,CTV,Video,National,154.0,Estimated,Property category and service type based heuristic,Medium
+TCL Channel,CTV,220,"3,500,000",Entertainment,English,CTV/Smart TV,CTV,Video,National,154.0,Estimated,Property category and service type based heuristic,Medium
+Jio Setup Box,CTV,165,"15,000,000","Entertainment, News, Sports","Hindi, English",CTV/Smart TV,CTV,Video,National,115.5,Estimated,Property category and service type based heuristic,Medium
+Xiaomi TV+: Watch Live TV,CTV,245,"5,846,400","Entertainment, News","Hindi, English",CTV/Smart TV,CTV,Video,National,171.5,Estimated,Property category and service type based heuristic,Medium
+Samsung TV Plus,CTV,330,"8,000,000","Entertainment, News, Sports","Hindi, English",CTV/Smart TV,CTV,Video,Top 8 metros,231.0,Estimated,Property category and service type based heuristic,Medium
+ZEE5,CTV,235,"7,500,000","Entertainment, Movies, Regional, Kids","Hindi, English, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi","Android, iOS, Web",CTV,Video,Top 8 metros,164.5,Estimated,Property category and service type based heuristic,Medium
+MovieArk: Stream Movies & Live,CTV,220,"1,245,600","Entertainment, Movies",English,CTV/Smart TV,CTV,Video,National,154.0,Estimated,Property category and service type based heuristic,Medium
+moneycontrol.com,WEB,85,"44,860,000","Finance, News","English, Hindi",Web,Web/mWeb,Display,Top 8 metros,59.5,Estimated,Property category and service type based heuristic,Medium
+newsbytesapp.com,WEB,80,"15,000,000",News,English,Web,Web/mWeb,Display,National,56.0,Estimated,Property category and service type based heuristic,Medium
+cricbuzz.com,WEB,70,"60,000,000",Sports,"English, Hindi",Web,Web/mWeb,"Display, Video",Top 8 metros,49.0,Estimated,Property category and service type based heuristic,Medium
+navbharattimes.indiatimes.com,WEB,70,"40,000,000",News,Hindi,Web,Web/mWeb,Display,National,49.0,Estimated,Property category and service type based heuristic,Medium
+learncbse.in,WEB,70,"10,000,000",Education,"English, Hindi",Web,Web/mWeb,Display,National,49.0,Estimated,Property category and service type based heuristic,Medium
+hindustantimes.com,WEB,70,"60,000,000",News,"English, Hindi",Web,Web/mWeb,Display,National,49.0,Estimated,Property category and service type based heuristic,Medium
+livehindustan.com,WEB,70,"45,000,000",News,Hindi,Web,Web/mWeb,Display,National,49.0,Estimated,Property category and service type based heuristic,Medium
+jagran.com,WEB,70,"50,000,000",News,Hindi,Web,Web/mWeb,Display,National,49.0,Estimated,Property category and service type based heuristic,Medium
+eenadu.net,WEB,70,"20,000,000","News, Regional",Telugu,Web,Web/mWeb,Display,National,49.0,Estimated,Property category and service type based heuristic,Medium
+aajtak.in,WEB,70,"70,000,000",News,Hindi,Web,Web/mWeb,Display,National,49.0,Estimated,Property category and service type based heuristic,Medium
